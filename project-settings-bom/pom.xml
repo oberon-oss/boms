@@ -7,7 +7,7 @@
     <parent>
         <groupId>eu.oberon-oss</groupId>
         <artifactId>project-settings</artifactId>
-        <version>4.25.6</version>
+        <version>4.25.7</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
@@ -37,7 +37,7 @@
         <byte-buddy.version>1.18.16</byte-buddy.version>
         <assertj-core.version>3.27.7</assertj-core.version>
         <logcaptor.version>2.13.0</logcaptor.version>
-        <git-commit-in-log.version>1.0.2</git-commit-in-log.version>
+        <git-commit-in-log.version>1.0.3</git-commit-in-log.version>
 
     </properties>
 
